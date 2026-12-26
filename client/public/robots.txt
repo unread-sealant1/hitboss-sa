@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# Replace https://hitboss-sa.example with the production domain before launch
+# (and update client/public/sitemap.xml to match).
+Sitemap: https://hitboss-sa.example/sitemap.xml
